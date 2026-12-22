@@ -33,6 +33,7 @@ Most of the code that runs them is closed. The parts that are useful on their ow
 | [terraform-provider-tissue](https://github.com/tissue-systems/terraform-provider-tissue) | Channels, vitals, rotations and escalation policies in Terraform or OpenTofu |
 | [mast-claude-plugin](https://github.com/tissue-systems/mast-claude-plugin) | Your phone buzzes when Claude Code is waiting on you |
 | [mast-codex-plugin](https://github.com/tissue-systems/mast-codex-plugin) | The same for Codex |
+| [assistant-plugins](https://github.com/tissue-systems/assistant-plugins) | Ask Cursor or Cline who's on call, or what a failing probe saw. Objectgate's plugin is in there too |
 | [mast-status](https://github.com/tissue-systems/mast-status) | Mast's status page, hosted here so it stays up when we don't |
 
 ### Building on Tissue Cloud
