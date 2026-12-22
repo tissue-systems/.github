@@ -22,6 +22,7 @@ Most of the code that runs them is closed. The parts that are useful on their ow
 | [hoptrace](https://github.com/tissue-systems/hoptrace) | A path trace like `mtr --report`, run inside your process over an unprivileged ICMP socket. No root needed, on Linux and macOS, IPv4 and IPv6. Mast uses it for the trace on a failed check. Rust. |
 | [stripe-poke](https://github.com/tissue-systems/stripe-poke) | The plumbing for Stripe webhooks that never loses one. It checks the signature, records an event only after your handler succeeds so Stripe's retry still counts, and delivers the state you derive through a queue that retries until the other side takes it. It came out of our billing gateway. Rust. |
 | [mail-reports](https://github.com/tissue-systems/mail-reports) | Reads the DMARC and TLS reports other mail systems send about your domain, straight from the raw message: aggregate, failure and TLS-RPT, gzipped or zipped. A report address is public, so anyone can mail it anything, and every step has a cap on size, depth, record count and time. Mast's inbound mail runs every report through it. Rust. |
+| [cron-due](https://github.com/tissue-systems/cron-due) | Tells you whether a cron job is overdue. Give it the schedule and the last check-in, and it returns when the first missed run was due and how many runs were missed. It reads a schedule the way Debian cron does, clock changes included. It came out of Mast's scheduled heartbeats. Rust. |
 
 ### Sending pages to Mast
 
